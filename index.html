@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#e64012">
+
+    <title>Grupo AC | Iniciar sesión</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+      
+        <header class="topbar">
+            <h1>GRUPO AC</h1>
+            <span class="version">v: 1.2.31</span>
+        </header>
+
+
+        <section class="login-content">
+
+          
+            <div class="quick-icon">
+                <span class="paper">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </span>
+
+                <span class="plus">+</span>
+            </div>
+
+
+        
+            <div class="brand">
+
+                <div class="brand-symbol">
+                    <span class="symbol-blue"></span>
+                    <span class="symbol-teal"></span>
+                </div>
+
+                <div class="brand-copy">
+
+                    <span class="brand-grupo">GRUPO</span>
+
+                    <span class="brand-ac">
+                        AC
+
+                        <span class="dots">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </span>
+                    </span>
+
+                </div>
+
+                <p>COMERCIALIZACIÓN Y LOGÍSTICA</p>
+
+            </div>
+
+
+          
+            <form class="login-form" id="loginForm">
+
+                
+                <label class="field active" id="userField">
+
+                    <span class="field-label">Usuario</span>
+
+                    <span class="field-icon user-icon">●</span>
+
+                    <input
+                        type="text"
+                        id="usuario"
+                        name="usuario"
+                        value=""
+                        autocomplete="username"
+                        inputmode="none"
+                    >
+
+                </label>
+
+
+               
+                <label class="field password-field" id="passwordField">
+
+                    <span class="field-label">Contraseña</span>
+
+                    <span class="field-icon lock-icon">▣</span>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder=""
+                        autocomplete="current-password"
+                        inputmode="none"
+                    >
+
+           
+                    <button
+                        type="button"
+                        class="eye-button"
+                        id="togglePassword"
+                        aria-label="Mostrar contraseña"
+                        title="Mostrar contraseña"
+                    >
+                        <svg
+                            id="eyeIcon"
+                            viewBox="0 0 24 24"
+                            width="27"
+                            height="27"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        >
+                            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </button>
+
+                </label>
+
+
+           
+                <div class="gps-status">
+
+                    <span class="pin">●</span>
+
+                    <span>GPS Activado</span>
+
+                </div>
+
+
+              
+                <div class="keypad">
+
+                    <button type="button" data-key="1">1</button>
+                    <button type="button" data-key="2">2</button>
+                    <button type="button" data-key="3">3</button>
+
+                    <button type="button" data-key="4">4</button>
+                    <button type="button" data-key="5">5</button>
+                    <button type="button" data-key="6">6</button>
+
+                    <button type="button" data-key="7">7</button>
+                    <button type="button" data-key="8">8</button>
+                    <button type="button" data-key="9">9</button>
+
+                  
+                    <button
+                        type="button"
+                        class="delete"
+                        data-action="delete"
+                        aria-label="Borrar último número"
+                    >
+                        ⌫
+                    </button>
+
+                    <button type="button" data-key="0">0</button>
+
+                    <!-- ENTER -->
+                    <button
+                        type="button"
+                        class="enter"
+                        data-action="enter"
+                    >
+                        Enter ↵
+                    </button>
+
+                </div>
+
+               
+                <p id="formMessage" class="form-message" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
